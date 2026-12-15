@@ -1,0 +1,24 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Онлайн-ритейл • Повторные продажи</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#142c44;font:16px/1.5 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1080px;margin:auto;padding:3vw}header{color:#04765d;font-size:13px;font-weight:700;letter-spacing:2px}h1{font-size:clamp(28px,4vw,47px);letter-spacing:-.04em;margin:10px 0 20px;line-height:1.15}section,.row{display:flex;flex-wrap:wrap;gap:22px}section{background:#102e48;color:white;padding:25px;border-radius:16px;margin:20px 0}article{flex:1;min-width:145px}strong{display:block;color:#70edcd;font-size:34px}label,small{font-size:14px}select,button{display:block;font:inherit;color:#12344b;border:1px solid #becdd6;border-radius:6px;padding:8px;background:white}button{align-self:end;cursor:pointer}h2{font-size:21px;margin:0 0 12px}.chart{background:white;border-radius:14px;padding:22px;flex:1;min-width:min(100%,340px)}.bar{display:grid;grid-template-columns:74px 1fr 70px;align-items:center;margin:8px 0;font-size:14px}.bar b{text-align:right}i{height:14px;background:#158578;border-radius:0 4px 4px 0}p,footer{color:#415a70}footer{margin-top:20px;font-size:14px}a{color:#076b62}
+</style><main><header>ИВАН КУЛАКОВ / ONLINE RETAIL</header><h1>Когда клиенты покупают снова?</h1>
+<div class="row"><label>Окно наблюдения<select id="days"><option>30</option><option>60</option><option selected>90</option></select></label><label>Группа покупателей<select id="panel"><option value="fixed">С полным окном 90 дней</option><option value="available">Все с полным окном</option></select></label><label>Начало наблюдения<select id="start"><option>Декабрь 2010</option><option>Январь 2011</option></select></label><button id="save">Скачать CSV</button></div>
+<section id="summary" aria-live="polite"></section><div class="row"><div class="chart"><h2>По месяцу первой покупки</h2><small>Доля вернувшихся за выбранный срок</small><div id="byMonth"></div></div><div class="chart"><h2>Срок до второй покупки</h2><small>Число клиентов по интервалам, без повторного счёта</small><div id="intervals"></div><p id="note"></p><p>Первый месяц может включать давних клиентов. Сдвиньте начало на январь и сравните результат.</p></div></div>
+<footer>Визит объединяет покупки одного клиента за день. Данные до 30 ноября 2011 года включительно. Сентябрь представлен частично при окне 90 дней. Шкала долей до 100%, шкала числа клиентов до максимума в выборке. <a href="https://github.com/kylie9991/retail-cohorts-sql">Методика и SQL</a></footer></main>
+<script>
+const data=/*DATA*/[],el=id=>document.getElementById(id),fmt=n=>n.toLocaleString('ru-RU'),pct=(n,d)=>(100*n/d).toFixed(2).replace('.',',')+'%'
+function bar(label,value,width,hint){return '<div class="bar" title="'+hint+'"><span>'+label+'</span><i style="width:'+width+'%"></i><b>'+value+'</b></div>'}
+function render(){
+ const d=+el('days').value,f=el('panel').value==='fixed',skip=el('start').selectedIndex
+ const rows=data.filter(r=>r.panel===el('panel').value&&+r.days===d&&r.cohort!=='All'&&(!skip||r.cohort!=='2010-12'))
+ const sum=k=>rows.reduce((s,r)=>s+Number(r[k]),0),n=sum('n'),v=sum('returns')
+ el('summary').innerHTML=[['Клиентов с полным окном',fmt(n)],['Купили снова за '+d+' дней',fmt(v)],['Доля вернувшихся',pct(v,n)]].map(([l,x])=>'<article>'+l+'<strong>'+x+'</strong></article>').join('')
+ el('byMonth').innerHTML=rows.map(r=>bar(r.cohort,pct(r.returns,r.n),r.pct,r.returns+' из '+r.n)).join('')
+ const bins=rows.reduce((a,r)=>a.map((v,j)=>v+Number(r['bin'+(j+1)])),[0,0,0]).slice(0,d/30)
+ el('intervals').innerHTML=bins.map((b,j)=>bar((30*j+1)+'–'+(30*j+30),fmt(b),100*b/Math.max(...bins),pct(b,n))).join('')
+ el('note').textContent=(f?'У каждого клиента было 90 дней для наблюдения.':'При смене окна меняется состав группы.')+' За первые 30 дней вернулись '+pct(bins[0],v)+' всех, кто повторил покупку за выбранный срок.'
+ el('save').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([[Object.keys(rows[0]),...rows.map(Object.values)].join('\n')],{type:'text/csv'}));a.download='cohorts.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+}
+document.querySelectorAll('select').forEach(e=>e.onchange=render);render()
+</script></html>
+
