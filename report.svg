@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630"><rect width="100%" height="100%" fill="#f3f6fa" rx="18"/><rect width="100%" height="95" fill="#114959"/><g font-family="Arial, sans-serif"><text x="32" y="41" font-weight="bold" font-size="25" fill="white">Повторные покупки по месяцу первой покупки</text><text x="32" y="72" font-size="16" fill="white">Доля клиентов с покупкой в каждом следующем месяце, %    /    Пустая ячейка — нет наблюдения</text>
+<text x="32" y="132" fill="#193349" font-size="16">Когорта</text>
+<text x="127" y="132" fill="#193349" font-size="16">База</text>
+<text x="201" y="132" fill="#193349" font-size="16">M1</text>
+<text x="268" y="132" fill="#193349" font-size="16">M2</text>
+<text x="335" y="132" fill="#193349" font-size="16">M3</text>
+<text x="402" y="132" fill="#193349" font-size="16">M4</text>
+<text x="469" y="132" fill="#193349" font-size="16">M5</text>
+<text x="536" y="132" fill="#193349" font-size="16">M6</text>
+<text x="603" y="132" fill="#193349" font-size="16">M7</text>
+<text x="670" y="132" fill="#193349" font-size="16">M8</text>
+<text x="737" y="132" fill="#193349" font-size="16">M9</text>
+<text x="804" y="132" fill="#193349" font-size="16">M10</text>
+<text x="871" y="132" fill="#193349" font-size="16">M11</text>
+<text x="32" y="166" fill="#193349" font-size="16">2010-12</text>
+<text x="127" y="166" fill="#193349" font-size="16">885</text>
+<rect x="188" y="145" width="63" height="31" fill="#128776" rx="4"/>
+<text x="200" y="166" fill="white" font-size="16">36.6</text>
+<rect x="255" y="145" width="63" height="31" fill="#128776" rx="4"/>
+<text x="267" y="166" fill="white" font-size="16">32.3</text>
+<rect x="322" y="145" width="63" height="31" fill="#128776" rx="4"/>
+<text x="334" y="166" fill="white" font-size="16">38.4</text>
+<rect x="389" y="145" width="63" height="31" fill="#128776" rx="4"/>
+<text x="401" y="166" fill="white" font-size="16">36.3</text>
+<rect x="456" y="145" width="63" height="31" fill="#128776" rx="4"/>
+<text x="468" y="166" fill="white" font-size="16">39.8</text>
+<rect x="523" y="145" width="63" height="31" fill="#128776" rx="4"/>
+<text x="535" y="166" fill="white" font-size="16">36.3</text>
+<rect x="590" y="145" width="63" height="31" fill="#128776" rx="4"/>
+<text x="602" y="166" fill="white" font-size="16">34.9</text>
+<rect x="657" y="145" width="63" height="31" fill="#128776" rx="4"/>
+<text x="669" y="166" fill="white" font-size="16">35.4</text>
+<rect x="724" y="145" width="63" height="31" fill="#128776" rx="4"/>
+<text x="736" y="166" fill="white" font-size="16">39.5</text>
+<rect x="791" y="145" width="63" height="31" fill="#128776" rx="4"/>
+<text x="803" y="166" fill="white" font-size="16">37.4</text>
+<rect x="858" y="145" width="63" height="31" fill="#065646" rx="4"/>
+<text x="870" y="166" fill="white" font-size="16">50.3</text>
+<text x="32" y="201" fill="#193349" font-size="16">2011-01</text>
+<text x="127" y="201" fill="#193349" font-size="16">417</text>
+<rect x="188" y="180" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="200" y="201" fill="#103a42" font-size="16">22.1</text>
+<rect x="255" y="180" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="267" y="201" fill="#103a42" font-size="16">26.6</text>
+<rect x="322" y="180" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="334" y="201" fill="#103a42" font-size="16">23.0</text>
+<rect x="389" y="180" width="63" height="31" fill="#128776" rx="4"/>
+<text x="401" y="201" fill="white" font-size="16">32.1</text>
+<rect x="456" y="180" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="468" y="201" fill="#103a42" font-size="16">28.8</text>
+<rect x="523" y="180" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="535" y="201" fill="#103a42" font-size="16">24.7</text>
+<rect x="590" y="180" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="602" y="201" fill="#103a42" font-size="16">24.2</text>
+<rect x="657" y="180" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="669" y="201" fill="#103a42" font-size="16">30.0</text>
+<rect x="724" y="180" width="63" height="31" fill="#128776" rx="4"/>
+<text x="736" y="201" fill="white" font-size="16">32.6</text>
+<rect x="791" y="180" width="63" height="31" fill="#128776" rx="4"/>
+<text x="803" y="201" fill="white" font-size="16">36.5</text>
+<text x="32" y="236" fill="#193349" font-size="16">2011-02</text>
+<text x="127" y="236" fill="#193349" font-size="16">380</text>
+<rect x="188" y="215" width="63" height="31" fill="#ade0d7" rx="4"/>
+<text x="200" y="236" fill="#103a42" font-size="16">18.7</text>
+<rect x="255" y="215" width="63" height="31" fill="#ade0d7" rx="4"/>
+<text x="267" y="236" fill="#103a42" font-size="16">18.7</text>
+<rect x="322" y="215" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="334" y="236" fill="#103a42" font-size="16">28.4</text>
+<rect x="389" y="215" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="401" y="236" fill="#103a42" font-size="16">27.1</text>
+<rect x="456" y="215" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="468" y="236" fill="#103a42" font-size="16">24.7</text>
+<rect x="523" y="215" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="535" y="236" fill="#103a42" font-size="16">25.3</text>
+<rect x="590" y="215" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="602" y="236" fill="#103a42" font-size="16">27.9</text>
+<rect x="657" y="215" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="669" y="236" fill="#103a42" font-size="16">24.7</text>
+<rect x="724" y="215" width="63" height="31" fill="#128776" rx="4"/>
+<text x="736" y="236" fill="white" font-size="16">30.5</text>
+<text x="32" y="271" fill="#193349" font-size="16">2011-03</text>
+<text x="127" y="271" fill="#193349" font-size="16">452</text>
+<rect x="188" y="250" width="63" height="31" fill="#ade0d7" rx="4"/>
+<text x="200" y="271" fill="#103a42" font-size="16">15.0</text>
+<rect x="255" y="250" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="267" y="271" fill="#103a42" font-size="16">25.2</text>
+<rect x="322" y="250" width="63" height="31" fill="#ade0d7" rx="4"/>
+<text x="334" y="271" fill="#103a42" font-size="16">19.9</text>
+<rect x="389" y="250" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="401" y="271" fill="#103a42" font-size="16">22.4</text>
+<rect x="456" y="250" width="63" height="31" fill="#ade0d7" rx="4"/>
+<text x="468" y="271" fill="#103a42" font-size="16">16.8</text>
+<rect x="523" y="250" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="535" y="271" fill="#103a42" font-size="16">26.8</text>
+<rect x="590" y="250" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="602" y="271" fill="#103a42" font-size="16">23.0</text>
+<rect x="657" y="250" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="669" y="271" fill="#103a42" font-size="16">27.9</text>
+<text x="32" y="306" fill="#193349" font-size="16">2011-04</text>
+<text x="127" y="306" fill="#193349" font-size="16">300</text>
+<rect x="188" y="285" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="200" y="306" fill="#103a42" font-size="16">21.3</text>
+<rect x="255" y="285" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="267" y="306" fill="#103a42" font-size="16">20.3</text>
+<rect x="322" y="285" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="334" y="306" fill="#103a42" font-size="16">21.0</text>
+<rect x="389" y="285" width="63" height="31" fill="#ade0d7" rx="4"/>
+<text x="401" y="306" fill="#103a42" font-size="16">19.7</text>
+<rect x="456" y="285" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="468" y="306" fill="#103a42" font-size="16">22.7</text>
+<rect x="523" y="285" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="535" y="306" fill="#103a42" font-size="16">21.7</text>
+<rect x="590" y="285" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="602" y="306" fill="#103a42" font-size="16">26.0</text>
+<text x="32" y="341" fill="#193349" font-size="16">2011-05</text>
+<text x="127" y="341" fill="#193349" font-size="16">284</text>
+<rect x="188" y="320" width="63" height="31" fill="#ade0d7" rx="4"/>
+<text x="200" y="341" fill="#103a42" font-size="16">19.0</text>
+<rect x="255" y="320" width="63" height="31" fill="#ade0d7" rx="4"/>
+<text x="267" y="341" fill="#103a42" font-size="16">17.2</text>
+<rect x="322" y="320" width="63" height="31" fill="#ade0d7" rx="4"/>
+<text x="334" y="341" fill="#103a42" font-size="16">17.2</text>
+<rect x="389" y="320" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="401" y="341" fill="#103a42" font-size="16">20.8</text>
+<rect x="456" y="320" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="468" y="341" fill="#103a42" font-size="16">23.2</text>
+<rect x="523" y="320" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="535" y="341" fill="#103a42" font-size="16">26.4</text>
+<text x="32" y="376" fill="#193349" font-size="16">2011-06</text>
+<text x="127" y="376" fill="#193349" font-size="16">242</text>
+<rect x="188" y="355" width="63" height="31" fill="#ade0d7" rx="4"/>
+<text x="200" y="376" fill="#103a42" font-size="16">17.4</text>
+<rect x="255" y="355" width="63" height="31" fill="#ade0d7" rx="4"/>
+<text x="267" y="376" fill="#103a42" font-size="16">15.7</text>
+<rect x="322" y="355" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="334" y="376" fill="#103a42" font-size="16">26.4</text>
+<rect x="389" y="355" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="401" y="376" fill="#103a42" font-size="16">23.1</text>
+<rect x="456" y="355" width="63" height="31" fill="#128776" rx="4"/>
+<text x="468" y="376" fill="white" font-size="16">33.5</text>
+<text x="32" y="411" fill="#193349" font-size="16">2011-07</text>
+<text x="127" y="411" fill="#193349" font-size="16">188</text>
+<rect x="188" y="390" width="63" height="31" fill="#ade0d7" rx="4"/>
+<text x="200" y="411" fill="#103a42" font-size="16">18.1</text>
+<rect x="255" y="390" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="267" y="411" fill="#103a42" font-size="16">20.7</text>
+<rect x="322" y="390" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="334" y="411" fill="#103a42" font-size="16">22.3</text>
+<rect x="389" y="390" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="401" y="411" fill="#103a42" font-size="16">27.1</text>
+<text x="32" y="446" fill="#193349" font-size="16">2011-08</text>
+<text x="127" y="446" fill="#193349" font-size="16">169</text>
+<rect x="188" y="425" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="200" y="446" fill="#103a42" font-size="16">20.7</text>
+<rect x="255" y="425" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="267" y="446" fill="#103a42" font-size="16">24.9</text>
+<rect x="322" y="425" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="334" y="446" fill="#103a42" font-size="16">24.3</text>
+<text x="32" y="481" fill="#193349" font-size="16">2011-09</text>
+<text x="127" y="481" fill="#193349" font-size="16">299</text>
+<rect x="188" y="460" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="200" y="481" fill="#103a42" font-size="16">23.4</text>
+<rect x="255" y="460" width="63" height="31" fill="#128776" rx="4"/>
+<text x="267" y="481" fill="white" font-size="16">30.1</text>
+<text x="32" y="516" fill="#193349" font-size="16">2011-10</text>
+<text x="127" y="516" fill="#193349" font-size="16">358</text>
+<rect x="188" y="495" width="63" height="31" fill="#64c7b5" rx="4"/>
+<text x="200" y="516" fill="#103a42" font-size="16">24.0</text>
+<text x="32" y="551" fill="#193349" font-size="16">2011-11</text>
+<text x="127" y="551" fill="#193349" font-size="16">323</text>
+<text x="32" y="601" fill="#34556a" font-size="16">Каждый столбец — отдельный месяц. Клиент может вернуться после пропуска.</text>
+</g></svg>
